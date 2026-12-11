@@ -14,7 +14,7 @@ class RiskManager:
         martingale_enabled=True,
         multiplier=2.2,
         max_attempts=5,
-        daily_loss_limit=10.0,
+        daily_loss_limit=None,
     ):
         self.risk_percent = float(risk_percent)
         self.min_stake = float(min_stake)
